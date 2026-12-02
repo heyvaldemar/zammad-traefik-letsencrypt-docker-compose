@@ -7,7 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`ghcr.io/zammad/zammad:7.2.3` moved to `ghcr.io/zammad/zammad:7.2.4`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
+
+### Security
+
+- **`elasticsearch:8.19.26` was rebuilt upstream**; the pin moved from `sha256:9507398e316f…` to `sha256:e17c4d0d7220…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.8.25] - 2026-11-27
 
