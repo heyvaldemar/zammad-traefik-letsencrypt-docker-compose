@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`memcached:1.6-alpine` was rebuilt upstream**; the pin moved from `sha256:bfc2ee42c4ed…` to `sha256:8518594c2e6c…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.8.26] - 2026-12-03
 
