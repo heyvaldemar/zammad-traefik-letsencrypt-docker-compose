@@ -112,7 +112,7 @@ echo "=== test_failure_is_detected ==="
 # failure and must NOT leave a file under the name a restore would choose.
 before_count="$(in_backup "find '$BACKUP_DIR_IN_CONTAINER' -maxdepth 1 -name '*_zammad_db.psql.gz' | grep -c ." )"
 bad="$(dc run --rm --no-deps -T -e POSTGRESQL_HOST=nosuchhost.invalid backup zammad-backup-db 2>&1)"
-if printf '%s' "$bad" | grep -qF 'Database backup FAILED'; then
+if printf '%s' "$bad" | grep -F 'Database backup FAILED' >/dev/null; then
   pass "a dump against an unreachable database is reported as failed"
 else
   fail "a failing dump was not reported"
@@ -165,7 +165,7 @@ POSTGRES_DB="$DB_NAME" POSTGRES_USER="$DB_USER" docker run -d --name "$TMP" -e P
   -e POSTGRES_PASSWORD=e2erestorepassword "$IMAGE" >/dev/null 2>&1
 ready=false
 for _ in $(seq 1 60); do
-  if docker exec "$TMP" psql -tAq -U "$DB_USER" -d "$DB_NAME" -c 'select 1' 2>/dev/null | grep -q '^1$'; then ready=true; break; fi
+  if docker exec "$TMP" psql -tAq -U "$DB_USER" -d "$DB_NAME" -c 'select 1' 2>/dev/null | grep '^1$' >/dev/null; then ready=true; break; fi
   sleep 2
 done
 if [ "$ready" != true ]; then
