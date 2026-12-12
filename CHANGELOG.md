@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`ghcr.io/zammad/zammad:7.2.4` was rebuilt upstream**; the pin moved from `sha256:c3e5395961cb…` to `sha256:3d90e053d742…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.8.30] - 2026-12-11
 
