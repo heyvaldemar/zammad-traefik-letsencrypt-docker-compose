@@ -7,7 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`postgres:17-alpine` was rebuilt upstream**; the pin moved from `sha256:97697239e419…` to `sha256:92cf783251e1…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`memcached:1.6-alpine` was rebuilt upstream**; the pin moved from `sha256:2c7c135c460a…` to `sha256:b5b65e6bbe96…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`elasticsearch:8.19.26` was rebuilt upstream**; the pin moved from `sha256:e17c4d0d7220…` to `sha256:7c241dfffb83…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`traefik:3.8` was rebuilt upstream**; the pin moved from `sha256:dfa0119fead6…` to `sha256:941d9c397e4e…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.8.34] - 2026-12-16
 
