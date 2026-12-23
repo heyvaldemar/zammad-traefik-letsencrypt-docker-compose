@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.8.41] - 2026-12-23
+
 ### Security
 
 - **`ghcr.io/zammad/zammad:7.2.4` was rebuilt upstream**; the pin moved from `sha256:b839090bcceb…` to `sha256:c5232493463e…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -506,7 +510,8 @@ v1.2.0.
   deploy-and-test job that boots the full stack (init seeds the
   database) and requires the Zammad API to answer through Traefik.
 
-[Unreleased]: https://github.com/heyvaldemar/zammad-traefik-letsencrypt-docker-compose/compare/v1.8.40...HEAD
+[Unreleased]: https://github.com/heyvaldemar/zammad-traefik-letsencrypt-docker-compose/compare/v1.8.41...HEAD
+[1.8.41]: https://github.com/heyvaldemar/zammad-traefik-letsencrypt-docker-compose/compare/v1.8.40...v1.8.41
 [1.8.40]: https://github.com/heyvaldemar/zammad-traefik-letsencrypt-docker-compose/compare/v1.8.39...v1.8.40
 [1.8.39]: https://github.com/heyvaldemar/zammad-traefik-letsencrypt-docker-compose/compare/v1.8.38...v1.8.39
 [1.8.38]: https://github.com/heyvaldemar/zammad-traefik-letsencrypt-docker-compose/compare/v1.8.37...v1.8.38
